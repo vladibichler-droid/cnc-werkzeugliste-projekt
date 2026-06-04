@@ -1,0 +1,3 @@
+T01|Schaftfraeser|10 mm|60 mm|Schruppen
+T02|Bohrer|6 mm|80 mm|Bohren
+T03|Senker|12 mm|50 mm|Senken
